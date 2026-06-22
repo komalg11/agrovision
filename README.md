@@ -5,8 +5,8 @@ AgroVision is split into a FastAPI backend and a React/Vite frontend.
 ## Clone The Project
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone [https://github.com/komalg11/agrovision].git
+cd agrovision
 ```
 
 ## Backend Setup
